@@ -1,5 +1,6 @@
-# -- Extensions --
+# -- Extra Content--
+## Extensions
 
-# -- Ideas --
+## Ideas 
 
-# -- New features --
+## New features 
