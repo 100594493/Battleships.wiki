@@ -2,9 +2,7 @@
 ## What doesn't work?                                  
 Placing a ship using left click positions it randomly instead of on the cursor.
 
-Placing a ship using the buttons positions it randomly instead of in the direction of the button.
-
-Only two buttons (Right and Up) are available, the left and down buttons are missing.
+Rotating a ship using the buttons positions it randomly instead of rotating it.
 
 Game can fail to play because "The ship can't fit on the board".
 
