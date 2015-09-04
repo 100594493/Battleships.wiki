@@ -104,14 +104,14 @@ Code
 	              Gives the result after a shot has been made.
               o	BattleShipsGame
 	              Adds to players to the game, verifies that both have all their ships deployed before
-                      starting the game. Allows players to shoot and swap turns. Checks if players are destroyed.
+                  starting the game. Allows players to shoot and swap turns. Checks if players are destroyed.
               o	Direction
 	              An enumeration for the direction the ship can be oriented.
               o	ISeaGrid
 	              Allows each player to see and attack their opponent’s grid.
               o	Player
 	              Has its own Player grid and enemy grid. Checks if all ships are deployed and if all ships
-                      are destroyed.
+                  are destroyed.
               o	ResultOfAttack
 	              An enumeration with all possible results of an attack.
               o	SeaGrid
