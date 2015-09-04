@@ -1,6 +1,6 @@
 Resources
       -	Images
-              * Deploy
+              *  Deploy
 	           * Background for the ship placement / deployment screen after clicking play.
               *	deploy_button_hl
 	           Overlay for the currently selected ship in deployment screen.
