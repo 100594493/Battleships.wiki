@@ -3,7 +3,7 @@ Welcome to the Battleships wiki!
 list of all files, and what they are for.
 Resources
       -	Images
-              o	Deploy
+              o Deploy
 	           Background for the ship placement / deployment screen after clicking play.
               o	deploy_button_hl
 	           Overlay for the currently selected ship in deployment screen.
