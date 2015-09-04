@@ -1,5 +1,5 @@
-Resources
-***
+# Resources
+
       -	Images
               o Deploy
 	              Background for the ship placement / deployment screen after clicking play.
@@ -67,8 +67,8 @@ Resources
 	              Played when a shot misses and hits the water.
               o	Winner
 	              Played if the user wins the match.
-Code
-***
+# Code
+
       -	src
               o	DeploymentController
 	              Controls the player’s actions during the deployment phase.
