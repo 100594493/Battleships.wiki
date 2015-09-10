@@ -14,5 +14,8 @@
 ##Sounds##
 - SwinGameStart.wav
 
+##Fonts##
+- maven_pro_regular.ttf
+
 #Code#
 None
