@@ -6,7 +6,7 @@
 - FileDialog_Background.png
 - FileDialog_Inactive.png
 - FileDialog_Scroll.png
-- FileDialog_ScrollSmall
+- FileDialog_ScrollSmall.png
 - loader_empty.png
 - loader_full.png
 - SwinGameAni.png
