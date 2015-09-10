@@ -11,5 +11,8 @@
 - loader_full.png
 - SwinGameAni.png
 
+##Sounds##
+- SwinGameStart.wav
+
 #Code#
 None
